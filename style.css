@@ -139,7 +139,7 @@
 
 /** hero section **/
 .hero-section {
-    background-image: url("Amazon Clone (Resources)/hero_image.jpg");
+   background-image: url("./hero_image.jpg");
     background-size: 100% auto;
     background-position: top;
     background-repeat: no-repeat;
@@ -273,5 +273,3 @@ ul a {
 .copyright {
     padding-top: 5px;
 }
-
-
